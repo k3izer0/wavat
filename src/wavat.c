@@ -3,18 +3,8 @@
 #include <pdcurses.h>
 #include <stdio.h>
 
-int main(void)
+int main(int argc, char **argv)
 {
-    ma_engine engine;
-
-    if (ma_engine_init(NULL, &engine) != MA_SUCCESS) {
-        printf("Failed to initialize audio!\n");
-        return -1;
-    }
-
-    printf("Audio initialized sdggsdfsgdsg!\n");
-
-    ma_engine_uninit(&engine);
 
     return 0;
 }
