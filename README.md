@@ -40,7 +40,11 @@ Compile the program using your preferred C compiler, linking against PDCurses an
 For example, with GCC:
 
 ```bash
-gcc main.c -o wavat.exe -lpdcurses -lm
+gcc wavat.c -o wavat.exe `
+    -IC:/msys64/ucrt64/include `
+    -LC:/msys64/ucrt64/lib `
+    -lpdcurses_wincon `
+    -lwinmm
 ```
 
 **Note:** Make sure you have the appropriate PDCurses development files installed.
