@@ -3,3 +3,5 @@ gcc wavat.c -o wavat.exe `
     -LC:/msys64/ucrt64/lib `
     -lpdcurses_wincon `
     -lwinmm
+
+
